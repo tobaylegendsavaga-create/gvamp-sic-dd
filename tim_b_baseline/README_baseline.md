@@ -78,4 +78,10 @@ Status baseline untuk Tim C: **noise optik siap dipakai sebagai pembanding.** No
 
 ## 9. Anggota Tim B
 
-Tobagus, Allam, Kenza, Fadil, Egista. Kontribusi masing-masing: [ISI].
+Tobagus, Allam, Kenza, Fadil, Egista. Kontribusi masing-masing:
+
+- **Allam**: menjalankan kode di MATLAB (sweep SNR noise optik untuk 16-ASK-0,2 dan 16-ASK-1) dan menyimpan hasilnya.
+- **Tobagus**: mengatur repositori GitHub (fork, struktur folder `tim_b_baseline`, unggah hasil, dan akses anggota).
+- **Kenza**: Mempelajari repositori dan skrip, lalu menyusun penjelasan parameternya.
+- **Fadil**: Menulis dan melengkapi README_baseline.md dan log percobaan.
+- **Egista**: Membantu menyelesaikan error saat menjalankan kode dan menyiapkan serah-terima ke Tim C dan D.
