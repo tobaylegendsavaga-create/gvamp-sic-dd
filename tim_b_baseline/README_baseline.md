@@ -25,9 +25,9 @@ Status ringkas (3 Desember 2026): **baseline noise optik (16-ASK-0,2 dan 16-ASK-
 
 ## 4. Percobaan yang dijalankan
 
-| No | Skrip | Parameter | Hasil disimpan (waktu di header .mat) | Dijalankan oleh Allam | Status |
+| No | Skrip | Parameter | Hasil disimpan (waktu di header .mat) | Dijalankan oleh  | Status |
 |---|---|---|---|---|---|
-| 1 | `ex1a_prePD_noise.m`, 16-ASK-0.2 | Sama dengan skrip asli: M=16, S=4, n=2048, Nb=16, Ptx=-16:2:30, it=250, L=4 km, Rs=300 GBd | 2 Des 2026 17:08 (Windows) | [ISI] | Selesai |
+| 1 | `ex1a_prePD_noise.m`, 16-ASK-0.2 | Sama dengan skrip asli: M=16, S=4, n=2048, Nb=16, Ptx=-16:2:30, it=250, L=4 km, Rs=300 GBd | 2 Des 2026 17:08 (Windows) | allam | Selesai |
 | 2 | `ex1a_prePD_noise.m`, 16-ASK-1 | Sama seperti di atas | 2 Des 2026 21:53 (Windows) | - | Selesai |
 | 3 | `ex1b_postPD_noise.m` (elektrik) | - | Belum ada hasil tim | - | Belum dijalankan |
 | 4 | `ex1a_prePD_noise_iter.m`, `ex1b_postPD_noise_iter.m` | - | Belum ada hasil tim | - | Belum dijalankan |
