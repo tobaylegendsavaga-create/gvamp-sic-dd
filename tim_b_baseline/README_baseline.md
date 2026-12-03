@@ -84,4 +84,4 @@ Tobagus, Allam, Kenza, Fadil, Egista. Kontribusi masing-masing:
 - **Tobagus**: mengatur repositori GitHub (fork, struktur folder `tim_b_baseline`, unggah hasil, dan akses anggota).
 - **Kenza**: Mempelajari repositori dan skrip, lalu menyusun penjelasan parameternya.
 - **Fadil**: Menulis dan melengkapi README_baseline.md dan log percobaan.
-- **Egista**: Membantu menyelesaikan error saat menjalankan kode dan menyiapkan serah-terima ke Tim C dan D.
+- **Egista**: Membantu menyelesaikan error saat menjalankan kode dan menyiapkan serah-terima ke TIM C dan D.
